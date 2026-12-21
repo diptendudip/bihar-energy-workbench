@@ -68,3 +68,7 @@ The contact snapshot and its provenance are in `public/official-directory.mjs` a
 - [OpenStreetMap / Nominatim usage policy](https://operations.osmfoundation.org/policies/nominatim/)
 
 Third-party notices remain alongside their respective files.
+
+## License
+
+The [MIT License](LICENSE) covers the original software, tests, fictional test cases and technical documentation. Public directory records, source snapshots in `evidence/`, community reports, map data, names and logos are outside this grant. Third-party code and other materials retain their existing licenses and attribution notices.
